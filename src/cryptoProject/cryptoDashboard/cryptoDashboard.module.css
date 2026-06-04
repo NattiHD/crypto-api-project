@@ -1,0 +1,29 @@
+/* src/components/CryptoDashboard.module.css */
+
+.cryptoDashboard { /* שם הקלאס ב-camelCase */
+    max-width: 1200px; /* רוחב מירבי לכל הלוח */
+    margin: 0 auto; /* ממקם את הלוח במרכז הדף */
+    padding: 20px;
+}
+
+ul {
+    list-style: none; /* מסיר את נקודות הרשימה */
+    padding: 0;
+    margin: 0;
+    display: flex; /* מסדר את רשימת הכרטיסים בשורה */
+    flex-wrap: wrap; /* מאפשר לכרטיסים לעבור שורה אם אין מספיק מקום */
+    gap: 20px; /* רווח אחיד בין הכרטיסים */
+    justify-content: center; /* ממקם את הכרטיסים במרכז העמוד */
+}
+
+h1 {
+    text-align: center;
+    color: #2c3e50; /* כחול כהה */
+    margin-bottom: 30px;
+}
+
+h2 { /* עבור הודעת טעינה/שגיאה */
+    text-align: center;
+    color: #555;
+    margin-top: 50px;
+}

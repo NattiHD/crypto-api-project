@@ -1,0 +1,48 @@
+/* src/components/CryptoCard.module.css */
+
+.cryptoCard { /* שם הקלאס ב-camelCase */
+    background-color: #fff; /* רקע לבן לכרטיס */
+    border-radius: 12px; /* פינות מעוגלות */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* צל עדין ונעים */
+    padding: 20px;
+    text-align: center;
+    width: 200px; /* רוחב קבוע לכרטיס */
+    display: flex;
+    flex-direction: column; /* מסדר את התוכן בטור */
+    align-items: center; /* מיישר את הפריטים למרכז */
+    transition: transform 0.2s ease-in-out; /* אנימציה חלקה במעבר עכבר */
+}
+
+.cryptoCard:hover {
+    transform: translateY(-5px); /* קפיצה קלה כלפי מעלה במעבר עכבר */
+}
+
+.cryptoCard img {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 10px;
+}
+
+.cryptoCard h2 { /* שם המטבע */
+    font-size: 1.2em; /* גודל גופן מעט גדול יותר */
+    margin: 10px 0 5px;
+    color: #2c3e50; /* כחול כהה */
+}
+
+.cryptoCard h3 { /* המחיר */
+    font-size: 1.5em; /* גודל גופן גדול יותר למחיר */
+    font-weight: bold;
+    margin: 0;
+    padding: 5px 0;
+    transition: color 0.3s ease-in-out; /* אנימציה למעבר צבע חלק */
+
+}
+
+/*!* סגנונות לשינוי מחיר *!*/
+/*.priceUp { !* שם הקלאס ב-camelCase *!*/
+/*    color: #27ae60; !* ירוק חזק יותר לעלייה *!*/
+/*}*/
+
+/*.priceDown { !* שם הקלאס ב-camelCase *!*/
+/*    color: #e74c3c; !* אדום חזק יותר לירידה *!*/
+/*}*/
